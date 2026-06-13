@@ -108,7 +108,7 @@ jobs:
           flutter test --coverage
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           files: packages/loq_flutter/coverage/lcov.info
           flags: loq_flutter
