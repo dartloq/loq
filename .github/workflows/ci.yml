@@ -11,7 +11,7 @@ jobs:
     name: Analyze
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/bootstrap-workspace
 
       - name: Check formatting
@@ -33,7 +33,7 @@ jobs:
       matrix:
         package: [loq, loq_shelf]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/test-package
         with:
           package: ${{ matrix.package }}
@@ -60,7 +60,7 @@ jobs:
           --health-timeout 3s
           --health-retries 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Install libsqlite3
         run: sudo apt-get install -y libsqlite3-0
@@ -94,7 +94,7 @@ jobs:
     name: Test (loq_flutter)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/bootstrap-workspace
 
       - name: Analyze

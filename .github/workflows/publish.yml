@@ -24,7 +24,7 @@ jobs:
       id-token: write
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           # Need history so we can check the tag is reachable from
           # main. A shallow clone wouldn't have the merge-base.
