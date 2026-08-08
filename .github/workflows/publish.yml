@@ -98,7 +98,7 @@ jobs:
       # uses dart-lang/setup-dart; Flutter's bundle skips OIDC and
       # falls back to interactive auth for reasons we couldn't
       # explain (env vars are all present, Dart version is recent).
-      - uses: dart-lang/setup-dart@v1.7.2
+      - uses: dart-lang/setup-dart@v1.8.0
         with:
           sdk: stable
 
